@@ -1,0 +1,33 @@
+/*
+Theme Name: Toposel Assignment
+Author: Mylo
+Version: 1.0
+*/
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.announcement-bar {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.hero img {
+  width: 100%;
+}
+
+.brands {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding: 10px;
+}
+
+.product-card {
+  padding: 10px;
+}
